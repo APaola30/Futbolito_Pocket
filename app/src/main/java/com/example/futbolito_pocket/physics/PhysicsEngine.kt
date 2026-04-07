@@ -8,8 +8,8 @@ import kotlin.math.sqrt
 object PhysicsEngine {
 
     private const val FRICTION = 0.985f
-    private const val SENSOR_SCALE = 0.35f
-    private const val RESTITUTION = 0.62f   // rebote
+    private const val SENSOR_SCALE = 0.5f
+    private const val RESTITUTION = 0.7f   // rebote
     private const val MAX_SPEED = 28f
 
     fun update(
